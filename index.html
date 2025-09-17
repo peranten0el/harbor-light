@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harbor Light Community Center</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    header, nav, main, section, footer {
+      padding: 20px;
+    }
+    header {
+      background-color: #003366;
+      color: white;
+      text-align: center;
+    }
+    nav {
+      background-color: #006699;
+    }
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+    }
+    nav li {
+      margin: 0 15px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+    }
+    section {
+      padding: 30px 20px;
+    }
+    footer {
+      background-color: #003366;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+    .center-and-space-content {
+      text-align: center;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <img src="logo.jpg" alt="Harbor Light Community Center Logo" width="100">
+    <h1>Welcome to Harbor Light Community Center</h1>
+  </header>
+
+  <!-- Navigation -->
+  <nav role="navigation">
+    <ul>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#services">Our Services</a></li>
+      <li><a href="#events">Join Our Events</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Content -->
+  <main>
+    <section id="about">
+      <h2>About Us</h2>
+      <p>We are a community center dedicated to providing services, events, and educational programs for everyone.</p>
+      <img src="community-center.jpg" alt="Harbor Light Community Center People">
+    </section>
+
+    <section id="services">
+      <h2>Our Services</h2>
+      <p>We offer workshops, fitness programs, and social activities to strengthen our community.</p>
+    </section>
+
+    <section id="events" itemscope itemtype="http://schema.org/Event">
+      <h2>Join Our Events</h2>
+      <p>
+        <strong itemprop="name">Annual Summer Festival</strong><br>
+        Date: <time itemprop="startDate" datetime="2050-06-15">June 15, 2050</time><br>
+        <span itemprop="description">A fun-filled day with food, music, and activities for the whole family.</span>
+      </p>
+    </section>
+  </main
